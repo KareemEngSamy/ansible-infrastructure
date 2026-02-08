@@ -1,0 +1,6 @@
+---
+- name: Setup Jenkins
+  hosts: cicd
+  become: true
+  roles:
+    - cicd

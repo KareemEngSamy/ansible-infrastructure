@@ -1,0 +1,7 @@
+---
+- name: Bootstrap servers
+  hosts: all
+  become: true
+  roles:
+    - common
+    - security
